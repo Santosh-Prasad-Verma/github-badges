@@ -11,7 +11,6 @@
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-June%202026-orange?style=for-the-badge&logo=github&labelColor=0d1117)
 ![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge&labelColor=0d1117)
 ![Badges](https://img.shields.io/badge/Total%20Badges-11-blueviolet?style=for-the-badge&labelColor=0d1117)
-![Maintainer](https://img.shields.io/badge/Maintainer-Santosh-blue?style=for-the-badge&labelColor=0d1117)
 
 <br/>
 <br/>
@@ -26,10 +25,6 @@
 </div>
 
 ---
-
-## 👋 About
-
-Hi, I'm **Santosh Prasad Verma**! I created this guide because I wanted a single, easy-to-follow resource for everything related to GitHub profile badges. Most info out there is scattered across forums and blog posts — this repo brings it all together in one place.
 
 ## 📖 Introduction
 
